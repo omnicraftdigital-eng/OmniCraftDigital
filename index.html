@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmniCraft Digital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+line-height:1.7;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#08111f;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00d9ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#0f172a,#1e3a8a);
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#00d9ff;
+}
+
+.hero p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00d9ff;
+color:#000;
+font-weight:bold;
+border-radius:40px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+background:#fff;
+transform:scale(1.05);
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00d9ff;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:#172554;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#1d4ed8;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+background:#172554;
+padding:30px;
+border-radius:15px;
+max-width:700px;
+margin:auto;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:#08111f;
+padding:20px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">OmniCraft Digital</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Grow Your Business With <span>OmniCraft Digital</span></h1>
+
+<p>
+Professional Graphic Design, Video Editing,
+UI/UX Design, Website Development,
+App Development and Speed Optimization Services.
+</p>
+
+<a href="#contact" class="btn">Get Started</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🎨 Graphic Design</h3>
+<p>
+Logos, Banners, Social Media Posts, Branding Kits and Professional Designs.
+</p>
+</div>
+
+<div class="card">
+<h3>🎬 Video Editing</h3>
+<p>
+YouTube Videos, Instagram Reels, Shorts and Corporate Video Editing.
+</p>
+</div>
+
+<div class="card">
+<h3>📱 UI/UX Design</h3>
+<p>
+Beautiful Mobile App Interfaces and Website Layout Designs.
+</p>
+</div>
+
+<div class="card">
+<h3>🖥 Website Development</h3>
+<p>
+WordPress, Shopify, Wix and Responsive Business Websites.
+</p>
+</div>
+
+<div class="card">
+<h3>📲 App Development</h3>
+<p>
+Basic Android & iOS Applications with Clean UI.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Speed Optimization</h3>
+<p>
+Website Bug Fixes, SEO Basics and Performance Improvements.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<div>
+
+<h2>Creative Digital Agency</h2>
+
+<p>
+
+OmniCraft Digital helps businesses build a strong online presence with
+creative designs, modern websites, engaging videos and digital branding.
+We deliver high-quality work with affordable pricing and timely delivery.
+
+</p>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact-box">
+
+<p><strong>Company:</strong> OmniCraft Digital</p>
+
+<p><strong>Phone:</strong> +91 9315607137</p>
+
+<p><strong>Email:</strong> Omnicraftdigital@gmail.com</p>
+
+<p><strong>Instagram:</strong> @Omnicraft.digital</p>
+
+<a class="btn" href="tel:+919315607137">Call Now</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 OmniCraft Digital | All Rights Reserved
+
+</footer>
+
+</body>
+  </html>
